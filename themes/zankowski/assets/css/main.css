@@ -100,6 +100,8 @@ img { max-width: 100%; height: auto; }
 
 .cv-header h1 { margin-bottom: 0.25rem; }
 .cv-label { margin: 0; }
+.cv-title { display: flex; align-items: center; gap: 0.5rem; }
+.cv-download { display: inline-flex; padding: 0.25rem; }
 .cv-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0.5rem 0 1.5rem; }
 .cv section { border-top: 1px solid var(--line); }
 .cv section h2 { margin-top: 1.5rem; }
@@ -117,7 +119,8 @@ blockquote p { margin: 0 0 0.25rem; }
 @media screen {
   .cv section h2 { color: var(--accent); }
   .cv-header h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .cv-links a:not(.cv-download) { display: none; }
+  .cv-links { display: none; }
+  .cv-title { margin-bottom: 1.5rem; }
 }
 
 @media screen and (max-width: 600px) {

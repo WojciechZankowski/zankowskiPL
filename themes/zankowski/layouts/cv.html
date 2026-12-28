@@ -3,12 +3,16 @@
 <article class="cv">
   <header class="cv-header">
     <h1>{{ $resume.basics.name }}</h1>
-    <p class="cv-label">{{ $resume.basics.label }}</p>
+    <div class="cv-title">
+      <p class="cv-label">{{ $resume.basics.label }}</p>
+      <a class="cv-download" href="{{ "cv.pdf" | relURL }}" download title="Download PDF" aria-label="Download PDF">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></svg>
+      </a>
+    </div>
     <p class="cv-links">
       {{ with $resume.basics.website }}<a href="{{ . }}">{{ replaceRE "^https?://" "" . }}</a>{{ end }}
       {{ range $resume.basics.profiles }}<a href="{{ .url }}">{{ .network }}</a>{{ end }}
       {{ with $resume.basics.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
-      <a class="cv-download" href="{{ "cv.pdf" | relURL }}" download>Download PDF</a>
     </p>
   </header>
 
@@ -103,13 +107,6 @@
   <section>
     <h2>Languages</h2>
     <p>{{ range $index, $language := . }}{{ if $index }} · {{ end }}{{ $language.language }} ({{ $language.fluency }}){{ end }}</p>
-  </section>
-  {{ end }}
-
-  {{ with $resume.interests }}
-  <section>
-    <h2>Interests</h2>
-    <p>{{ range $index, $interest := . }}{{ if $index }} · {{ end }}{{ $interest.name }}: {{ delimit $interest.keywords ", " }}{{ end }}</p>
   </section>
   {{ end }}
 </article>

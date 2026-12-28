@@ -2,7 +2,7 @@
   "basics": {
     "name": "Wojciech Zankowski",
     "label": "Software Architect & Engineer",
-    "summary": "Self-driven, passionate, committed and highly accountable software architect and engineer specializing in market trading and asset management discipline. Flexible with languages, tools and everything that leads to a good solution. Enjoying his life in the beautiful area of Zürich lake.",
+    "summary": "Self-driven, passionate, committed and highly accountable software architect and engineer specializing in market trading and asset management discipline. Flexible with languages, tools and everything that leads to a good solution. Recently heavily involved in designing and building AI systems. Enjoying his life in the beautiful area of Zürich lake.",
     "website": "https://zankowski.pl",
     "email": "wojciech@zankowski.pl",
     "location": {
@@ -37,12 +37,14 @@
             "Planning and leading multiple modernization projects to remove the usage of legacy frameworks and improve the overall architecture",
             "Active involvement in software development across multiple technologies",
             "Planning, designing and building agentic solution for Advisory space, including creation of small AI team",
+            "Heavily involved in building AI systems with Pydantic AI, assistant-ui and the A2A and MCP protocols",
+            "Designing the architecture of AI-enabled systems",
             "Participation in the workforce strategy setup for the organization",
-            "Constant highest possible performance reviews, UBS Golden Certified Engineer"
+            "Constant highest possible performance reviews, UBS Gold Certified Engineer"
           ]
         }
       ],
-      "keywords": ["Microsoft Azure (AKS, Cosmos DB, Postgres, OpenAI)", "Java", "Angular", "React", "Node", "C#"]
+      "keywords": ["Microsoft Azure (AKS, Cosmos DB, Postgres, OpenAI)", "Pydantic AI", "assistant-ui", "A2A", "MCP", "Java", "Angular", "React", "Node", "C#"]
     },
     {
       "name": "Credit Suisse AG",
@@ -109,7 +111,7 @@
   "certificates": [
     { "name": "Azure AI Fundamentals", "issuer": "Microsoft" },
     { "name": "Azure Fundamentals", "issuer": "Microsoft" },
-    { "name": "UBS Golden Certified Engineer", "issuer": "UBS" },
+    { "name": "UBS Gold Certified Engineer", "issuer": "UBS" },
     {
       "name": "Oracle Certified Professional: Java SE 17 Developer",
       "issuer": "Oracle",
@@ -125,7 +127,8 @@
   ],
   "skills": [
     { "name": "Architecture & Leadership", "keywords": ["Solution Architecture", "Technical Ownership", "Platform Modernization", "Team Leadership", "Workforce Strategy"] },
-    { "name": "Cloud & AI", "keywords": ["Microsoft Azure", "AKS", "Cosmos DB", "Azure OpenAI", "Agentic Solutions", "Docker"] },
+    { "name": "AI", "keywords": ["AI System Architecture", "Agentic Solutions", "Pydantic AI", "assistant-ui", "A2A", "MCP", "Azure OpenAI"] },
+    { "name": "Cloud", "keywords": ["Microsoft Azure", "AKS", "Cosmos DB", "Docker"] },
     { "name": "Backend", "keywords": ["Java", "Spring Boot", "C#", "Node.js", "Python", "Apache Kafka", "GraphQL", "OpenAPI", "FIX Protocol"] },
     { "name": "Frontend", "keywords": ["Angular", "React", "TypeScript"] },
     { "name": "Data", "keywords": ["PostgreSQL", "Oracle DB", "MySQL"] }
@@ -135,9 +138,5 @@
     { "language": "English", "fluency": "Fluent" },
     { "language": "Spanish", "fluency": "Fluent" },
     { "language": "German", "fluency": "Basic" }
-  ],
-  "interests": [
-    { "name": "Sports", "keywords": ["Football", "Trail running", "Squash", "Tennis"] },
-    { "name": "Puzzles", "keywords": ["Rubik's Cube", "Sudoku"] }
   ]
 }
