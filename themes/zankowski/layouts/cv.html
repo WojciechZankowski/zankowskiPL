@@ -29,9 +29,21 @@
         <span>{{ time.Format "Jan 2006" (printf "%s-01" .startDate) }} – {{ with .endDate }}{{ time.Format "Jan 2006" (printf "%s-01" .) }}{{ else }}Present{{ end }}</span>
       </div>
       <p class="cv-org">{{ .name }}{{ with .location }} · {{ . }}{{ end }}</p>
+      {{ with .note }}<p class="cv-note">{{ . }}</p>{{ end }}
+      {{ with .roles }}
+      <div class="cv-roles">
+      {{ range . }}
+      <div class="cv-entry-heading cv-role">
+        <h3>{{ .position }} · {{ .location }}</h3>
+        <span>{{ time.Format "Jan 2006" (printf "%s-01" .startDate) }} – {{ time.Format "Jan 2006" (printf "%s-01" .endDate) }}</span>
+      </div>
+      {{ end }}
+      </div>
+      {{ end }}
       {{ range .engagements }}
-      <p>{{ .name }}</p>
-      <ul>{{ range .highlights }}<li>{{ . }}</li>{{ end }}</ul>
+      {{ with .name }}<p class="cv-engagement">{{ . }}</p>{{ end }}
+      {{ with .summary }}<p>{{ . }}</p>{{ end }}
+      {{ with .highlights }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
       {{ end }}
       {{ with .keywords }}<p class="cv-keywords">{{ delimit . " · " }}</p>{{ end }}
     </div>
@@ -50,6 +62,7 @@
       </div>
       <p class="cv-org">{{ .institution }}</p>
       {{ with .summary }}<p>{{ . }}</p>{{ end }}
+      {{ with .thesis }}<p>Thesis: {{ . }}</p>{{ end }}
     </div>
     {{ end }}
   </section>
@@ -59,7 +72,7 @@
   <section>
     <h2>Certificates</h2>
     <ul>
-      {{ range . }}<li><a href="{{ .url }}">{{ .name }}</a> · {{ .issuer }} · {{ time.Format "Jan 2006" (printf "%s-01" .date) }}</li>{{ end }}
+      {{ range . }}<li>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }} · {{ .issuer }}{{ with .date }} · {{ time.Format "Jan 2006" (printf "%s-01" .) }}{{ end }}</li>{{ end }}
     </ul>
   </section>
   {{ end }}
@@ -83,18 +96,6 @@
   <section>
     <h2>Skills</h2>
     {{ range . }}<p><strong>{{ .name }}:</strong> {{ delimit .keywords " · " }}</p>{{ end }}
-  </section>
-  {{ end }}
-
-  {{ with $resume.references }}
-  <section>
-    <h2>Testimonials</h2>
-    {{ range . }}
-    <blockquote>
-      <p>{{ .reference }}</p>
-      <footer>{{ .name }}</footer>
-    </blockquote>
-    {{ end }}
   </section>
   {{ end }}
 

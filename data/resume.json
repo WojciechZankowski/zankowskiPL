@@ -1,8 +1,8 @@
 {
   "basics": {
     "name": "Wojciech Zankowski",
-    "label": "Software Engineer",
-    "summary": "Self-driven, passionate and committed software engineer specializing in market trading and asset management discipline. Flexible with languages, tools and everything that leads to good solution. Enjoying his life in the beautiful area of Zürich.",
+    "label": "Software Architect & Engineer",
+    "summary": "Self-driven, passionate, committed and highly accountable software architect and engineer specializing in market trading and asset management discipline. Flexible with languages, tools and everything that leads to a good solution. Enjoying his life in the beautiful area of Zürich lake.",
     "website": "https://zankowski.pl",
     "email": "wojciech@zankowski.pl",
     "location": {
@@ -24,57 +24,53 @@
   },
   "work": [
     {
-      "name": "Credit Suisse AG",
-      "position": "Vice President",
-      "startDate": "2022-03",
+      "name": "UBS AG",
+      "position": "Crew Technical Architect & Lead Engineer",
+      "startDate": "2023-11",
       "endDate": "",
-      "location": "Zürich, Switzerland",
-      "engagements": [
-        { "name": "International Wealth Management", "highlights": ["Platform modernization and consolidation"] }
-      ],
-      "keywords": ["Java SE 17", "Spring Boot", "OpenAPI", "Apache Kafka", "GraphQL"]
-    },
-    {
-      "name": "Luxoft Financial Services AG (for Credit Suisse AG)",
-      "position": "Lead Software Engineer",
-      "startDate": "2019-09",
-      "endDate": "2022-02",
-      "location": "Zürich, Switzerland"
-    },
-    {
-      "name": "Luxoft Financial Services AG",
-      "position": "Senior Software Engineer",
-      "startDate": "2019-04",
-      "endDate": "2019-08",
-      "location": "Zürich, Switzerland"
-    },
-    {
-      "name": "Luxoft Financial Services AG",
-      "position": "Senior Software Engineer",
-      "startDate": "2018-10",
-      "endDate": "2019-03",
-      "location": "Wroclaw, Poland"
-    },
-    {
-      "name": "Luxoft Financial Services AG",
-      "position": "Software Engineer",
-      "startDate": "2017-08",
-      "endDate": "2018-10",
-      "location": "Wroclaw, Poland",
       "engagements": [
         {
-          "name": "International Wealth Management - Portfolio Solutions",
+          "name": "Wealth Management - Advisory Crew",
           "highlights": [
-            "Technical Leadership for a team of 6 Full-Stack Developers, 2 Business Analysts and 1 QA tester",
-            "Technical leadership, designing & development of Client-ready Portfolio Opportunity generation project, Sustainable Investing initiative, Transaction Applicability project and tailored-made process for Premium Clients",
-            "Development and maintenance of suite of Portfolio Solutions applications in Private Banking - 360° Advisory Process, BookBuilder and Portfolio Advisory & Monitoring",
-            "Leading Neue Aargauer Bank migration",
-            "Introducing integration test framework with usage of WireMock",
-            "Development and maintenance of client facing Robo-Advisory application in Private Banking - 360° Advisory Process. Building application from the scratch with all core functionalities like Client Information, Portfolio Analysis, Portfolio Optimization and Regulatory features."
+            "Technical ownership and guidance for 10 applications in Advisory organization (100 people)",
+            "Close collaboration with Lead Engineers to ensure aligned architecture and deployment strategy across solutions in the organization",
+            "Planning and leading multiple modernization projects to remove the usage of legacy frameworks and improve the overall architecture",
+            "Active involvement in software development across multiple technologies",
+            "Planning, designing and building agentic solution for Advisory space, including creation of small AI team",
+            "Participation in the workforce strategy setup for the organization",
+            "Constant highest possible performance reviews, UBS Golden Certified Engineer"
           ]
         }
       ],
-      "keywords": ["Java SE 8", "Java EE", "Google Guice", "Google Guava", "Hibernate", "Oracle DB", "Angular 4+", "TypeScript", "D3.js", "AngularJS", "Enterprise Architect", "JProfiler", "Liquibase", "Splunk"]
+      "keywords": ["Microsoft Azure (AKS, Cosmos DB, Postgres, OpenAI)", "Java", "Angular", "React", "Node", "C#"]
+    },
+    {
+      "name": "Credit Suisse AG",
+      "position": "Software Engineer → Senior Software Architect",
+      "startDate": "2017-08",
+      "endDate": "2023-11",
+      "location": "Wroclaw → Zürich",
+      "note": "Worked on the same Credit Suisse project throughout: first as part of Luxoft Financial Services, then internalised by Credit Suisse in March 2022.",
+      "roles": [
+        { "position": "Senior Software Architect", "startDate": "2021-10", "endDate": "2023-11", "location": "Zürich" },
+        { "position": "Lead Software Engineer", "startDate": "2019-09", "endDate": "2021-10", "location": "Zürich" },
+        { "position": "Senior Software Engineer", "startDate": "2019-04", "endDate": "2019-08", "location": "Zürich" },
+        { "position": "Senior Software Engineer", "startDate": "2018-10", "endDate": "2019-03", "location": "Wroclaw" },
+        { "position": "Software Engineer", "startDate": "2017-08", "endDate": "2018-10", "location": "Wroclaw" }
+      ],
+      "engagements": [
+        {
+          "name": "International Wealth Management - Portfolio Advisory Solutions",
+          "summary": "Growing together with the organization, starting the journey from being a good software engineer and finishing with being the key person, software architect and lead engineer in the organization.",
+          "highlights": [
+            "Becoming one of the key people/engineers in the organization and together with a small team, creating an architecture blueprint for the platform renovation, alongside developing first business functionality based on the new design.",
+            "Technical leadership for a team with full ownership of modern Robo-Advisory application and development across all advisory applications within the organization. Team had 6 Full-Stack Developers, 2 Business Analysts and 1 Tester",
+            "Development and technical leadership, for multiple projects across years like mass-portfolio optimizations, sustainable investing, Neue Aargauer Bank data migration",
+            "Development and maintenance of suite of Portfolio Solutions applications in Private Banking - 360° Advisory Process, BookBuilder and Portfolio Advisory & Monitoring"
+          ]
+        }
+      ],
+      "keywords": ["Java 8/17", "Oracle DB", "Angular 4+", "TypeScript", "AngularJS"]
     },
     {
       "name": "Empirica S.A.",
@@ -84,28 +80,10 @@
       "location": "Wroclaw, Poland",
       "engagements": [
         {
-          "name": "Algorithmic Trading Platform",
-          "highlights": [
-            "Order Engine, Portfolio Monitoring, Strategy Executor and Backtesting platform development",
-            "Trading strategies implementation for market makers",
-            "FIX Brokers integration, e.g. Interactive Brokers",
-            "Market Data Feeds integration, e.g. Oanda, Interactive Brokers",
-            "System maintenance"
-          ]
-        },
-        {
-          "name": "Robo Advisory Platform",
-          "highlights": [
-            "Implementation of portfolio re-balancing logic, building REST and Web Socket services",
-            "Defining specification for Robo-Advisory platform",
-            "Taking part in system architecture and planning integrations with external systems",
-            "Leading project and determining requirements for development team",
-            "Contact with clients and taking part in client meetings",
-            "Leading Scrum ceremonies: backlog refinement, sprint planning"
-          ]
+          "summary": "Key person in the design and development of algorithmic trading and robo-advisory platforms, implementing market-making strategies, broker and market-data integrations, automated portfolio rebalancing, system architecture, and Agile delivery while working directly with clients."
         }
       ],
-      "keywords": ["Java SE 8", "FIX 4.2/5.0 Protocol", "Java Swing", "Spring Framework", "Spring Boot", "MySQL", "Chronicle", "Hudson", "Eclipse MAT", "VisualVM", "JConsole", "Hibernate", "AngularJS"]
+      "keywords": ["Java 8", "FIX 4.2/5.0 Protocol", "Java Swing", "Spring Framework", "Spring Boot", "MySQL", "Chronicle", "Hudson", "Eclipse MAT", "VisualVM", "JConsole", "Hibernate", "AngularJS"]
     }
   ],
   "education": [
@@ -115,7 +93,8 @@
       "studyType": "Bachelor of Science",
       "startDate": "2012-10",
       "endDate": "2016-01",
-      "summary": "Faculty is teaching how to use the information tools, including writing simple programs, desiging data bases and active use of the Internet resources. The studies program involves elements of microeconomy, secrets of managing enterprise finances or the selected issues of market economy. They learn basics in law - especially in the civil law part, economic circulation, competition and consumer protection or intellectual and industrial property protection."
+      "summary": "The faculty is teaching how to use the information tools, including writing simple programs, designing data bases and active use of the Internet resources. The studies program involves elements of microeconomy, secrets of managing enterprise finances or the selected issues of market economy. They learn basics in law - especially in the civil law part, economic circulation, competition and consumer protection or intellectual and industrial property protection.",
+      "thesis": "Modular systems for home automation"
     }
   ],
   "projects": [
@@ -128,6 +107,9 @@
     }
   ],
   "certificates": [
+    { "name": "Azure AI Fundamentals", "issuer": "Microsoft" },
+    { "name": "Azure Fundamentals", "issuer": "Microsoft" },
+    { "name": "UBS Golden Certified Engineer", "issuer": "UBS" },
     {
       "name": "Oracle Certified Professional: Java SE 17 Developer",
       "issuer": "Oracle",
@@ -142,29 +124,20 @@
     }
   ],
   "skills": [
-    { "name": "Backend", "keywords": ["Java", "Java EE", "FIX Protocol 4.2 - 5.0", "Spring Framework", "Spring Boot", "Hibernate", "Google Guice", "Python", "Oracle DB", "MySQL", "Liquibase"] },
-    { "name": "Frontend", "keywords": ["Angular", "TypeScript", "D3.js", "HTML", "CSS", "Java Swing"] },
-    { "name": "Tools", "keywords": ["IntelliJ IDEA", "Eclipse", "Git", "SVN", "Docker", "Eclipse MAT", "VisualVM", "JProfiler", "JMeter", "Splunk", "Maven"] },
-    { "name": "Other", "keywords": ["TeamCity", "Jenkins", "Enterprise Architect", "Gliffy", "Balsamiq"] }
+    { "name": "Architecture & Leadership", "keywords": ["Solution Architecture", "Technical Ownership", "Platform Modernization", "Team Leadership", "Workforce Strategy"] },
+    { "name": "Cloud & AI", "keywords": ["Microsoft Azure", "AKS", "Cosmos DB", "Azure OpenAI", "Agentic Solutions", "Docker"] },
+    { "name": "Backend", "keywords": ["Java", "Spring Boot", "C#", "Node.js", "Python", "Apache Kafka", "GraphQL", "OpenAPI", "FIX Protocol"] },
+    { "name": "Frontend", "keywords": ["Angular", "React", "TypeScript"] },
+    { "name": "Data", "keywords": ["PostgreSQL", "Oracle DB", "MySQL"] }
   ],
   "languages": [
+    { "language": "Polish", "fluency": "Native" },
     { "language": "English", "fluency": "Fluent" },
     { "language": "Spanish", "fluency": "Fluent" },
-    { "language": "German", "fluency": "Basic" },
-    { "language": "Polish", "fluency": "Native" }
+    { "language": "German", "fluency": "Basic" }
   ],
   "interests": [
     { "name": "Sports", "keywords": ["Football", "Trail running", "Squash", "Tennis"] },
     { "name": "Puzzles", "keywords": ["Rubik's Cube", "Sudoku"] }
-  ],
-  "references": [
-    {
-      "name": "Jakub Bączkiewicz - Senior Software QA @ Capgemini",
-      "reference": "Wojciech is a role model both in IT world and private life. He has outstanding knowledge regarding programming and software development and is a natural-born leader. He is passionate about what he is doing and always takes responsibility for his and he's team decisions. He has clear vision of the projects he's working in, persistently pursues his goals and makes impossible - possible. I strongly recommend him as your future coworker, teammate and leader."
-    },
-    {
-      "name": "Patryk Stopyra - Security Developer @ UBS",
-      "reference": "What is most characteristic for him - it's his engagement. When he obtains a problem to be solved - he focuses on it, gets 100% involved into the subject and does not give up until he comes out with an accurate solution. And he is usually extremely efficient with this."
-    }
   ]
 }
