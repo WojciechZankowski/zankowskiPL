@@ -4,7 +4,11 @@
   <li>
     <a href="{{ .RelPermalink }}">
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02, 2006" }}</time>
-      <span class="post-title">{{ .Title }}</span>
+      {{ $lang := .Params.language | default "en" }}
+      {{ $languages := dict "en" "English" "pl" "Polish" "de" "German" "es" "Spanish" }}
+      {{ $name := index $languages $lang }}
+      {{ if not $name }}{{ errorf "Unknown language %q in %s" $lang .File.Path }}{{ end }}
+      <span class="post-title"><span lang="{{ $lang }}">{{ .Title }}</span> <img class="flag" src="{{ printf "flags/%s.svg" $lang | relURL }}" alt="{{ $name }}" title="{{ $name }}" width="18" height="12"></span>
     </a>
   </li>
   {{ end }}
