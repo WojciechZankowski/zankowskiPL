@@ -3,4 +3,4 @@ title: ""
 description: "Wojciech Zankowski's personal website"
 ---
 
-Engineer in Zürich
+Engineer & Architect in Zürich

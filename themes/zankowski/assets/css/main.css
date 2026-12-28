@@ -7,10 +7,11 @@
 @font-face { font-family: "Source Serif 4"; src: url("../fonts/source-serif-4-latin-ext-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0100-024F, U+1E00-1EFF; }
 
 :root {
-  --text: #282828;
-  --muted: #676767;
-  --accent: #2f5d46;
-  --line: rgb(103 103 103 / 14%);
+  --background: #fff;
+  --text: #282b25;
+  --muted: #65695d;
+  --accent: #4f7942;
+  --line: rgb(79 121 66 / 20%);
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --serif: "Source Serif 4", Georgia, serif;
 }
@@ -21,7 +22,7 @@ html { overflow-y: scroll; -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: #fff;
+  background: var(--background);
   color: var(--text);
   font: 17px/1.6 var(--serif);
 }
@@ -44,11 +45,11 @@ body > header {
   gap: 0.25rem 1.5rem;
   min-height: 54px;
   padding-block: 0.5rem;
-  background: #fff;
+  background: var(--background);
 }
 
 .brand {
-  color: var(--muted);
+  color: var(--accent);
   font: 500 17px/25px "Chakra Petch", var(--sans);
   letter-spacing: 1.7px;
   text-transform: uppercase;
@@ -79,13 +80,13 @@ h1 { margin: 1rem 0; font-size: 1.6rem; }
 h2 { margin: 2rem 0 0.75rem; font-size: 1.2rem; }
 
 .tagline p { margin: 0; }
-.tagline + h1 { margin: 2.5rem 0 0; color: var(--muted); font-size: 0.95rem; }
+.tagline + h1 { margin: 4rem 0 0; color: var(--accent); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
 
 .post-list { margin: 0.5rem 0 0; padding: 0; list-style: none; }
 .post-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 1.5rem; padding: 0.7rem 0; }
 .post-list time { grid-area: 1 / 2; }
 .post-title { grid-area: 1 / 1; }
-.flag { margin-left: 0.4rem; border: 1px solid var(--line); box-sizing: content-box; }
+.post-lang { display: inline-block; margin-left: 0.4rem; color: var(--muted); font: 11px/1 var(--sans); letter-spacing: 0.08em; text-decoration: none; }
 .post-list a:hover .post-title { color: var(--accent); text-decoration: underline; }
 
 time, .post-empty, .cv-label, .cv-links, .cv-entry-heading span, .cv-keywords, blockquote footer {
@@ -113,6 +114,7 @@ blockquote { margin: 0 0 1.25rem; }
 blockquote p { margin: 0 0 0.25rem; }
 
 @media screen {
+  .cv section h2 { color: var(--accent); }
   .cv-header h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .cv-links a:not(.cv-download) { display: none; }
 }

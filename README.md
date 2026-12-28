@@ -27,7 +27,7 @@ The generated site is written to `public/`.
 ## Content
 
 - Blog posts belong in `content/posts/` and use Hugo Markdown front matter.
-  Set `language` to `en` (default), `pl`, `de` or `es` to choose the flag in the list.
+  Set `language` to `en` (default), `pl`, `de` or `es` to choose the language label in the list.
 - The CV data is stored in `data/resume.json`.
 - Layout and visual styles are in `themes/zankowski/`.
 

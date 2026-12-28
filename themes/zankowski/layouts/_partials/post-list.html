@@ -8,7 +8,7 @@
       {{ $languages := dict "en" "English" "pl" "Polish" "de" "German" "es" "Spanish" }}
       {{ $name := index $languages $lang }}
       {{ if not $name }}{{ errorf "Unknown language %q in %s" $lang .File.Path }}{{ end }}
-      <span class="post-title"><span lang="{{ $lang }}">{{ .Title }}</span> <img class="flag" src="{{ printf "flags/%s.svg" $lang | relURL }}" alt="{{ $name }}" title="{{ $name }}" width="18" height="12"></span>
+      <span class="post-title"><span lang="{{ $lang }}">{{ .Title }}</span> <abbr class="post-lang" title="{{ $name }}">{{ upper $lang }}</abbr></span>
     </a>
   </li>
   {{ end }}
