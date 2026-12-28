@@ -141,10 +141,11 @@ blockquote p { margin: 0 0 0.25rem; }
   h2, h3, .cv-entry-heading, .cv-org, .cv-note, .cv-engagement { break-after: avoid; }
   .cv-role { break-after: auto; }
   .cv-roles { break-inside: avoid; }
-  /* WeasyPrint mis-sizes the flex heading. */
+  /* ATS parsers need a standard font and no floats, which scramble the text order. */
+  .cv { --sans: Arial, "Liberation Sans", sans-serif; font-family: var(--sans); }
   .cv-entry-heading { display: block; }
   .cv-entry-heading h3 { display: inline; }
-  .cv-entry-heading span { float: right; }
+  .cv-entry-heading span::before { content: " | "; }
   .cv li, blockquote { break-inside: avoid; }
   time, .cv-label, .cv-links, .cv-entry-heading span, .cv-keywords, blockquote footer { font-size: 9pt; }
 }

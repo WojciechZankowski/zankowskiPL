@@ -2,7 +2,7 @@
   "basics": {
     "name": "Wojciech Zankowski",
     "label": "Software Architect & Engineer",
-    "summary": "Self-driven, passionate, committed and highly accountable software architect and engineer specializing in market trading and asset management discipline. Flexible with languages, tools and everything that leads to a good solution. Recently heavily involved in designing and building AI systems. Enjoying his life in the beautiful area of Zürich lake.",
+    "summary": "Self-driven, passionate, committed and highly accountable software architect and engineer specializing in market trading and asset management discipline. Flexible with languages, tools and everything that leads to a good solution. Recently heavily involved in designing and building Artificial Intelligence (AI) systems. Enjoying his life in the beautiful area of Zürich lake.",
     "website": "https://zankowski.pl",
     "email": "wojciech@zankowski.pl",
     "location": {
@@ -37,21 +37,21 @@
             "Planning and leading multiple modernization projects to remove the usage of legacy frameworks and improve the overall architecture",
             "Active involvement in software development across multiple technologies",
             "Planning, designing and building agentic solution for Advisory space, including creation of small AI team",
-            "Heavily involved in building AI systems with Pydantic AI, assistant-ui and the A2A and MCP protocols",
+            "Heavily involved in building AI systems with Pydantic AI, assistant-ui, Agent2Agent (A2A) and Model Context Protocol (MCP)",
             "Designing the architecture of AI-enabled systems",
             "Participation in the workforce strategy setup for the organization",
             "Constant highest possible performance reviews, UBS Gold Certified Engineer"
           ]
         }
       ],
-      "keywords": ["Microsoft Azure (AKS, Cosmos DB, Postgres, OpenAI)", "Pydantic AI", "assistant-ui", "A2A", "MCP", "Java", "Angular", "React", "Node", "C#"]
+      "keywords": ["Microsoft Azure", "Azure Kubernetes Service (AKS)", "Cosmos DB", "PostgreSQL", "Azure OpenAI", "Pydantic AI", "assistant-ui", "A2A", "MCP", "Java", "Angular", "React", "Node", "C#"]
     },
     {
       "name": "Credit Suisse AG",
-      "position": "Software Engineer → Senior Software Architect",
+      "position": "Software Engineer to Senior Software Architect",
       "startDate": "2017-08",
       "endDate": "2023-11",
-      "location": "Wroclaw → Zürich",
+      "location": "Wroclaw and Zürich",
       "note": "Worked on the same Credit Suisse project throughout: first as part of Luxoft Financial Services, then internalised by Credit Suisse in March 2022.",
       "roles": [
         { "position": "Senior Software Architect", "startDate": "2021-10", "endDate": "2023-11", "location": "Zürich" },
@@ -85,7 +85,7 @@
           "summary": "Key person in the design and development of algorithmic trading and robo-advisory platforms, implementing market-making strategies, broker and market-data integrations, automated portfolio rebalancing, system architecture, and Agile delivery while working directly with clients."
         }
       ],
-      "keywords": ["Java 8", "FIX 4.2/5.0 Protocol", "Java Swing", "Spring Framework", "Spring Boot", "MySQL", "Chronicle", "Hudson", "Eclipse MAT", "VisualVM", "JConsole", "Hibernate", "AngularJS"]
+      "keywords": ["Java 8", "Financial Information eXchange (FIX) 4.2/5.0 Protocol", "Java Swing", "Spring Framework", "Spring Boot", "MySQL", "Chronicle", "Hudson", "Eclipse MAT", "VisualVM", "JConsole", "Hibernate", "AngularJS"]
     }
   ],
   "education": [
@@ -104,7 +104,7 @@
       "name": "IEXTrading4j",
       "category": "Open Source",
       "url": "https://github.com/WojciechZankowski/iextrading4j",
-      "summary": "IEX Trading allows to receive market and financial data. Their data can be accessed in real-time during market session, can be downloaded as recorded sessions in PCAP files or can be accessed by bunch of different API-s. Ecosystem of libraries allows to access each type of data from binary packets, REST, SSE or Websocket services.",
+      "summary": "Built an open-source ecosystem of Java libraries for IEX market and financial data, covering binary packets, packet capture (PCAP) files, REST, Server-Sent Events (SSE) and WebSocket services.",
       "keywords": ["Java", "REST", "WebSocket", "Market Data"]
     }
   ],

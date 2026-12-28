@@ -11,14 +11,14 @@
     </div>
     <p class="cv-links">
       {{ with $resume.basics.website }}<a href="{{ . }}">{{ replaceRE "^https?://" "" . }}</a>{{ end }}
-      {{ range $resume.basics.profiles }}<a href="{{ .url }}">{{ .network }}</a>{{ end }}
+      {{ range $resume.basics.profiles }}<a href="{{ .url }}">{{ replaceRE "^https?://" "" .url }}</a>{{ end }}
       {{ with $resume.basics.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
     </p>
   </header>
 
   {{ with $resume.basics.summary }}
   <section>
-    <h2>Profile</h2>
+    <h2>Summary</h2>
     <p>{{ . }}</p>
   </section>
   {{ end }}
@@ -32,13 +32,13 @@
         <h3>{{ .position }}</h3>
         <span>{{ time.Format "Jan 2006" (printf "%s-01" .startDate) }} – {{ with .endDate }}{{ time.Format "Jan 2006" (printf "%s-01" .) }}{{ else }}Present{{ end }}</span>
       </div>
-      <p class="cv-org">{{ .name }}{{ with .location }} · {{ . }}{{ end }}</p>
+      <p class="cv-org">{{ .name }}{{ with .location }}, {{ . }}{{ end }}</p>
       {{ with .note }}<p class="cv-note">{{ . }}</p>{{ end }}
       {{ with .roles }}
       <div class="cv-roles">
       {{ range . }}
       <div class="cv-entry-heading cv-role">
-        <h3>{{ .position }} · {{ .location }}</h3>
+        <h3>{{ .position }}, {{ .location }}</h3>
         <span>{{ time.Format "Jan 2006" (printf "%s-01" .startDate) }} – {{ time.Format "Jan 2006" (printf "%s-01" .endDate) }}</span>
       </div>
       {{ end }}
@@ -49,7 +49,7 @@
       {{ with .summary }}<p>{{ . }}</p>{{ end }}
       {{ with .highlights }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
       {{ end }}
-      {{ with .keywords }}<p class="cv-keywords">{{ delimit . " · " }}</p>{{ end }}
+      {{ with .keywords }}<p class="cv-keywords">{{ delimit . ", " }}</p>{{ end }}
     </div>
     {{ end }}
   </section>
@@ -74,9 +74,9 @@
 
   {{ with $resume.certificates }}
   <section>
-    <h2>Certificates</h2>
+    <h2>Certifications</h2>
     <ul>
-      {{ range . }}<li>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }} · {{ .issuer }}{{ with .date }} · {{ time.Format "Jan 2006" (printf "%s-01" .) }}{{ end }}</li>{{ end }}
+      {{ range . }}<li>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}, {{ .issuer }}{{ with .date }}, {{ time.Format "Jan 2006" (printf "%s-01" .) }}{{ end }}</li>{{ end }}
     </ul>
   </section>
   {{ end }}
@@ -99,14 +99,14 @@
   {{ with $resume.skills }}
   <section>
     <h2>Skills</h2>
-    {{ range . }}<p><strong>{{ .name }}:</strong> {{ delimit .keywords " · " }}</p>{{ end }}
+    {{ range . }}<p><strong>{{ .name }}:</strong> {{ delimit .keywords ", " }}</p>{{ end }}
   </section>
   {{ end }}
 
   {{ with $resume.languages }}
   <section>
     <h2>Languages</h2>
-    <p>{{ range $index, $language := . }}{{ if $index }} · {{ end }}{{ $language.language }} ({{ $language.fluency }}){{ end }}</p>
+    <p>{{ range $index, $language := . }}{{ if $index }}, {{ end }}{{ $language.language }} ({{ $language.fluency }}){{ end }}</p>
   </section>
   {{ end }}
 </article>
