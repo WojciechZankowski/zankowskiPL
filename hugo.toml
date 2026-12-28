@@ -11,17 +11,21 @@ copyright = 'Wojciech Zankowski'
 
 [menus]
   [[menus.main]]
-    name = 'Posts'
-    pageRef = '/posts'
+    name = 'GitHub'
+    url = 'https://github.com/WojciechZankowski'
     weight = 10
+  [[menus.main]]
+    name = 'LinkedIn'
+    url = 'https://linkedin.com/in/wojciech-zankowski'
+    weight = 20
+  [[menus.main]]
+    name = 'Email'
+    url = 'mailto:wojciech@zankowski.pl'
+    weight = 30
   [[menus.main]]
     name = 'CV'
     pageRef = '/cv'
-    weight = 20
-  [[menus.main]]
-    name = 'GitHub'
-    url = 'https://github.com/WojciechZankowski'
-    weight = 30
+    weight = 40
 
 [taxonomies]
   tag = 'tags'

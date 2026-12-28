@@ -34,4 +34,5 @@ The generated site is written to `public/`.
 
 Merge changes into `main`. GitHub Actions builds Hugo, generates `public/cv.pdf`, and deploys `public/` to GitHub Pages.
 
-Pages is configured for the `zankowski.pl` custom domain through `static/CNAME`.
+The `zankowski.pl` custom domain must be set in the repository's Pages settings
+and in DNS; `static/CNAME` alone does not configure it for Actions deployments.
