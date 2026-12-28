@@ -1,0 +1,27 @@
+baseURL = 'https://zankowski.pl/'
+locale = 'en-us'
+title = 'Wojciech Zankowski'
+theme = 'zankowski'
+enableGitInfo = true
+enableRobotsTXT = true
+copyright = 'Wojciech Zankowski'
+
+[params]
+  description = 'Software engineer, backend developer, and writer.'
+
+[menus]
+  [[menus.main]]
+    name = 'Posts'
+    pageRef = '/posts'
+    weight = 10
+  [[menus.main]]
+    name = 'CV'
+    pageRef = '/cv'
+    weight = 20
+  [[menus.main]]
+    name = 'GitHub'
+    url = 'https://github.com/WojciechZankowski'
+    weight = 30
+
+[taxonomies]
+  tag = 'tags'

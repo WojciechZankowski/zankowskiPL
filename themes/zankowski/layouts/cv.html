@@ -1,0 +1,98 @@
+{{ define "main" }}
+{{ $resume := hugo.Data.resume }}
+<article class="cv">
+  <header class="cv-header">
+    <h1>{{ $resume.basics.name }}</h1>
+    <p class="cv-label">{{ $resume.basics.label }}</p>
+    <p class="cv-links">
+      {{ with $resume.basics.website }}<a href="{{ . }}">{{ replaceRE "^https?://" "" . }}</a>{{ end }}
+      {{ range $resume.basics.profiles }}<a href="{{ .url }}">{{ .network }}</a>{{ end }}
+      <a href="/cv.pdf" download>Download PDF</a>
+    </p>
+  </header>
+
+  {{ with $resume.basics.summary }}
+  <section>
+    <h2>Profile</h2>
+    <p>{{ . }}</p>
+  </section>
+  {{ end }}
+
+  {{ with $resume.work }}
+  <section>
+    <h2>Experience</h2>
+    {{ range . }}
+    <div class="cv-entry">
+      <div class="cv-entry-heading">
+        <h3>{{ .position }}</h3>
+        <span>{{ .startDate }}–{{ if .endDate }}{{ .endDate }}{{ else }}Present{{ end }}</span>
+      </div>
+      <p class="cv-org">{{ .name }}{{ with .location }} · {{ . }}{{ end }}</p>
+      {{ with .summary }}<p>{{ . }}</p>{{ end }}
+      {{ with .keywords }}<p class="cv-keywords">{{ delimit . " · " }}</p>{{ end }}
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with $resume.education }}
+  <section>
+    <h2>Education</h2>
+    {{ range . }}
+    <div class="cv-entry">
+      <div class="cv-entry-heading">
+        <h3>{{ .studyType }} in {{ .area }}</h3>
+        <span>{{ .startDate }}–{{ .endDate }}</span>
+      </div>
+      <p class="cv-org">{{ .institution }}</p>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with $resume.certificates }}
+  <section>
+    <h2>Certificates</h2>
+    <ul>
+      {{ range . }}<li><a href="{{ .url }}">{{ .name }}</a> · {{ .issuer }} · {{ .date }}</li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  {{ with $resume.projects }}
+  <section>
+    <h2>Projects</h2>
+    {{ range . }}
+    <div class="cv-entry">
+      <div class="cv-entry-heading">
+        <h3><a href="{{ .url }}">{{ .name }}</a></h3>
+        {{ with .category }}<span>{{ . }}</span>{{ end }}
+      </div>
+      <p>{{ .summary }}</p>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with $resume.skills }}
+  <section>
+    <h2>Skills</h2>
+    {{ range . }}<p><strong>{{ .name }}:</strong> {{ delimit .keywords " · " }}</p>{{ end }}
+  </section>
+  {{ end }}
+
+  {{ with $resume.languages }}
+  <section>
+    <h2>Languages</h2>
+    <p>{{ range $index, $language := . }}{{ if $index }} · {{ end }}{{ $language.language }} ({{ $language.fluency }}){{ end }}</p>
+  </section>
+  {{ end }}
+
+  {{ with $resume.interests }}
+  <section>
+    <h2>Interests</h2>
+    <p>{{ range $index, $interest := . }}{{ if $index }} · {{ end }}{{ $interest.name }}: {{ delimit $interest.keywords ", " }}{{ end }}</p>
+  </section>
+  {{ end }}
+</article>
+{{ end }}

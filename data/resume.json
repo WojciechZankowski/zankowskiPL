@@ -1,0 +1,118 @@
+{
+  "basics": {
+    "name": "Wojciech Zankowski",
+    "label": "Software Engineer",
+    "summary": "Self-driven, passionate and committed software engineer specializing in market trading and asset management software. Flexible across languages and tools, focused on practical, high-quality solutions.",
+    "website": "https://zankowski.pl",
+    "email": "",
+    "location": {
+      "city": "Zürich",
+      "countryCode": "CH"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "WojciechZankowski",
+        "url": "https://github.com/WojciechZankowski"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Credit Suisse AG",
+      "position": "Vice President",
+      "startDate": "2022-03",
+      "endDate": "",
+      "location": "Zürich, Switzerland",
+      "summary": "International Wealth Management platform modernization and consolidation.",
+      "keywords": ["Java SE 17", "Spring Boot", "OpenAPI", "Apache Kafka", "GraphQL"]
+    },
+    {
+      "name": "Luxoft Financial Services AG",
+      "position": "Lead Software Engineer",
+      "startDate": "2019-09",
+      "endDate": "2022-02",
+      "location": "Zürich, Switzerland",
+      "summary": "Lead engineer supporting Credit Suisse International Wealth Management."
+    },
+    {
+      "name": "Luxoft Financial Services AG",
+      "position": "Senior Software Engineer",
+      "startDate": "2019-04",
+      "endDate": "2019-08",
+      "location": "Zürich, Switzerland"
+    },
+    {
+      "name": "Luxoft Financial Services AG",
+      "position": "Senior Software Engineer",
+      "startDate": "2018-10",
+      "endDate": "2019-03",
+      "location": "Wroclaw, Poland"
+    },
+    {
+      "name": "Luxoft Financial Services AG",
+      "position": "Software Engineer",
+      "startDate": "2017-08",
+      "endDate": "2018-10",
+      "location": "Wroclaw, Poland",
+      "summary": "Technical leadership and delivery for private-banking portfolio and advisory applications.",
+      "keywords": ["Java SE 8", "Java EE", "Angular 4+", "TypeScript", "D3.js", "Oracle DB", "Liquibase", "Splunk"]
+    },
+    {
+      "name": "Empirica S.A.",
+      "position": "Software Engineer",
+      "startDate": "2015-07",
+      "endDate": "2017-08",
+      "location": "Wroclaw, Poland",
+      "summary": "Development of algorithmic trading and robo-advisory platforms.",
+      "keywords": ["Java SE 8", "FIX Protocol", "Spring Framework", "Spring Boot", "MySQL", "Hibernate", "AngularJS"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Wroclaw University of Science and Technology",
+      "area": "Systems Engineering",
+      "studyType": "Bachelor of Science",
+      "startDate": "2012-10",
+      "endDate": "2016-01"
+    }
+  ],
+  "projects": [
+    {
+      "name": "IEXTrading4j",
+      "category": "Open Source",
+      "url": "https://github.com/WojciechZankowski/iextrading4j",
+      "summary": "Java ecosystem for accessing IEX market data through real-time REST, SSE, WebSocket, and binary packet services.",
+      "keywords": ["Java", "REST", "WebSocket", "Market Data"]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Oracle Certified Professional: Java SE 17 Developer",
+      "issuer": "Oracle",
+      "date": "2022-12",
+      "url": "https://education.oracle.com/oracle-certified-professional-java-se-17-developer/trackp_OCPJSE17"
+    },
+    {
+      "name": "Oracle Certified Professional: Java SE 11 Developer",
+      "issuer": "Oracle",
+      "date": "2021-04",
+      "url": "https://education.oracle.com/oracle-certified-professional-java-se-11-developer/trackp_OCPJAV11"
+    }
+  ],
+  "skills": [
+    { "name": "Backend", "keywords": ["Java", "Java EE", "FIX Protocol", "Spring Framework", "Spring Boot", "Hibernate", "Google Guice", "Python", "Oracle DB", "MySQL", "Liquibase"] },
+    { "name": "Frontend", "keywords": ["Angular", "TypeScript", "D3.js", "HTML", "CSS", "Java Swing"] },
+    { "name": "Tools", "keywords": ["IntelliJ IDEA", "Eclipse", "Git", "SVN", "Docker", "Maven", "JMeter", "Splunk"] }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Fluent" },
+    { "language": "Spanish", "fluency": "Fluent" },
+    { "language": "German", "fluency": "Basic" },
+    { "language": "Polish", "fluency": "Native" }
+  ],
+  "interests": [
+    { "name": "Sports", "keywords": ["Football", "Trail running", "Squash", "Tennis"] },
+    { "name": "Puzzles", "keywords": ["Rubik's Cube", "Sudoku"] }
+  ]
+}

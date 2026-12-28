@@ -1,16 +1,37 @@
-# My resume
+# Wojciech Zankowski's website
 
-My professional resume hosted on [https://zankowski.pl](https://zankowski.pl) and [https://zankowski.ch](https://zankowski.ch).
+A minimal Hugo website with a Markdown blog, browser CV, downloadable PDF CV, and GitHub Pages deployment.
 
-# Building
+## Development
 
-1. Download and install [HackMyResume](https://github.com/hacksalot/HackMyResume).
-1. Download and install [wkhtmltopdf](https://wkhtmltopdf.org), add it to the PATH.
-1. Go to the project root directory.
-1. Run [`build.sh`](build.sh).
+Install Hugo and WeasyPrint:
 
-The output is generated in the [`dist`](dist) directory.
+```sh
+brew install hugo weasyprint
+```
 
-# Acknowledgements
+Preview the site locally:
 
-Built with [Hackmyresume](https://github.com/hacksalot/HackMyResume), [FRESH](https://github.com/fresh-standard/fresh-resume-schema) and [FRESH Modern Template](https://github.com/fluentdesk/fresh-themes).
+```sh
+hugo server --bind 127.0.0.1 --port 1313
+```
+
+Create a production build and PDF:
+
+```sh
+./build.sh
+```
+
+The generated site is written to `public/`.
+
+## Content
+
+- Blog posts belong in `content/posts/` and use Hugo Markdown front matter.
+- The CV data is stored in `data/resume.json`.
+- Layout and visual styles are in `themes/zankowski/`.
+
+## Publishing
+
+Merge changes into `main`. GitHub Actions builds Hugo, generates `public/cv.pdf`, and deploys `public/` to GitHub Pages.
+
+Pages is configured for the `zankowski.pl` custom domain through `static/CNAME`.

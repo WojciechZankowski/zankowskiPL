@@ -1,13 +1,16 @@
-WORKING_DIR="${1:-${PWD}}"
-DIST_DIRECTORY=${WORKING_DIR}/dist
-THEME_SRC=${WORKING_DIR}/src/theme
-RESUME_SRC=${WORKING_DIR}/src
+#!/usr/bin/env bash
+set -euo pipefail
 
-rm -rf ${DIST_DIRECTORY}
+cd "$(dirname "$0")"
 
-mkdir -p ${DIST_DIRECTORY}/resumes
+hugo --gc --minify
 
-hackmyresume build ${RESUME_SRC}/resume.json TO ${DIST_DIRECTORY}/resumes/resume.html -t ${THEME_SRC}
-hackmyresume build ${RESUME_SRC}/resume.json TO ${DIST_DIRECTORY}/resumes/resume.pdf -t ${THEME_SRC}
+python3 -m http.server 1314 --directory public --bind 127.0.0.1 >/tmp/zankowski-hugo-server.log 2>&1 &
+server_pid=$!
+trap 'kill "$server_pid" 2>/dev/null || true' EXIT
 
-cp ${DIST_DIRECTORY}/resumes/resume.html ${DIST_DIRECTORY}/index.html
+curl --fail --silent --show-error --retry 20 --retry-delay 0 --retry-connrefused http://127.0.0.1:1314/cv/ >/dev/null
+weasyprint http://127.0.0.1:1314/cv/ public/cv.pdf
+
+kill "$server_pid" 2>/dev/null || true
+trap - EXIT
